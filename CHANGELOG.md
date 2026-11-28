@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-11-28
+
 ### Fixed
 
 - Use the plugin IDs the marketplace really lists for Codex (`angelscript` and `angelscript-mcp`); `angelscript-agent-kit@angelscript-agent-kit` does not exist.
@@ -11,6 +13,8 @@
 ### Changed
 
 - Show the install steps of each agent as a short block of commands instead of one table row.
+
+**Full Changelog**: https://github.com/angelscript-tools/angelscript-agent-kit/compare/v0.2.3...v0.2.4
 
 ## [0.2.3] - 2026-11-28
 
