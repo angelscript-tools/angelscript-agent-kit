@@ -7,7 +7,7 @@ The skill drives the `angelscript_*` tools of [angelscript-mcp](https://github.c
 ## Install
 
 ```
-/plugin install angelscript --marketplace angelscript-tools/angelscript-agent-kit
+/plugin install angelscript-tools --marketplace angelscript-tools/angelscript-agent-kit
 ```
 
 Source, install commands for other agents and the changelog: [angelscript-agent-kit](https://github.com/angelscript-tools/angelscript-agent-kit).

@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "angelscript",
+      "name": "angelscript-tools",
       "source": "./plugins/angelscript",
       "description": "Skill for writing and checking AngelScript scripts."
     },

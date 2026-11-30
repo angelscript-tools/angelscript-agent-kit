@@ -67,7 +67,7 @@ def check_manifests() -> None:
     if len(set(versions.values())) != 1:
         fail(f"plugin versions differ: {versions}")
     listed = {entry.get("name"): entry.get("source") for entry in data[".claude-plugin/marketplace.json"].get("plugins", [])}
-    if listed != {"angelscript": "./plugins/angelscript", "angelscript-mcp": "./plugins/angelscript-mcp"}:
+    if listed != {"angelscript-tools": "./plugins/angelscript", "angelscript-mcp": "./plugins/angelscript-mcp"}:
         fail(f".claude-plugin/marketplace.json: must list the two plugins under ./plugins, found {listed}")
     if (ROOT / ".claude-plugin" / "plugin.json").exists():
         fail(".claude-plugin/plugin.json: the repository root is not a plugin; keep the manifests under plugins/")

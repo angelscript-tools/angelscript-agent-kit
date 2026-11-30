@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.2.6] - 2026-11-30
+
+### Fixed
+
+- Rename the skill plugin from `angelscript` to `angelscript-tools`, so the plugin directory no longer flags the name as confusable. Install it with `/plugin install angelscript-tools@angelscript-agent-kit` or `codex plugin add angelscript-tools@angelscript-agent-kit`.
+
+**Full Changelog**: https://github.com/angelscript-tools/angelscript-agent-kit/compare/v0.2.5...v0.2.6
+
 ## [0.2.5] - 2026-11-30
 
 ### Changed

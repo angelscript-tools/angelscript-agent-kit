@@ -19,7 +19,7 @@ Elige tu agente. Todos reciben la skill y el servidor MCP.
 
 ~~~text
 /plugin marketplace add angelscript-tools/angelscript-agent-kit
-/plugin install angelscript@angelscript-agent-kit
+/plugin install angelscript-tools@angelscript-agent-kit
 /plugin install angelscript-mcp@angelscript-agent-kit
 ~~~
 
@@ -27,7 +27,7 @@ Elige tu agente. Todos reciben la skill y el servidor MCP.
 
 ~~~sh
 codex plugin marketplace add angelscript-tools/angelscript-agent-kit
-codex plugin add angelscript@angelscript-agent-kit
+codex plugin add angelscript-tools@angelscript-agent-kit
 codex plugin add angelscript-mcp@angelscript-agent-kit
 ~~~
 
