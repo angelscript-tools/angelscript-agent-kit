@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [0.2.5] - 2026-11-30
+
+### Changed
+
+- Name the plugin listing "AngelScript Tools" with `displayName`, so the plugin directory accepts it.
+- Describe the skill plugin as a community skill.
+
+**Full Changelog**: https://github.com/angelscript-tools/angelscript-agent-kit/compare/v0.2.4...v0.2.5
+
 ## [0.2.4] - 2026-11-28
 
 ### Fixed

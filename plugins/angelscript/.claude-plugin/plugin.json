@@ -1,7 +1,8 @@
 {
   "name": "angelscript",
-  "version": "0.2.4",
-  "description": "Skill for writing and checking AngelScript (.as) scripts that run inside a host application.",
+  "displayName": "AngelScript Tools",
+  "version": "0.2.5",
+  "description": "Community skill for writing and checking AngelScript (.as) scripts that run inside a host application.",
   "author": {
     "name": "Gaftherman"
   },

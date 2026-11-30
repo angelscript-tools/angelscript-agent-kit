@@ -1,6 +1,6 @@
 {
   "name": "angelscript-agent-kit",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Skill and MCP server for AngelScript: compile checks, symbol search and host API lookup for AI agents.",
   "author": {
     "name": "Gaftherman"
@@ -18,7 +18,7 @@
   "skills": "./plugins/angelscript/skills/",
   "mcpServers": "./plugins/angelscript-mcp/.mcp.json",
   "interface": {
-    "displayName": "AngelScript",
+    "displayName": "AngelScript Tools",
     "shortDescription": "Check, search and look up the host API of AngelScript scripts",
     "category": "Coding"
   }
